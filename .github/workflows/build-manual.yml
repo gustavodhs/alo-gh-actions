@@ -1,0 +1,9 @@
+jobs:
+    build:
+        steps:
+
+            - name: checkout do código
+              uses: actions/checkout@v2
+
+            - name: Configurar o Node.js
+            
